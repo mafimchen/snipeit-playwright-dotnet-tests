@@ -1,0 +1,13 @@
+bin/
+obj/
+TestResults/
+playwright-artifacts/
+.dotnet/
+.dotnet-install.ps1
+.nuget/
+.appdata/
+.playwright-browsers/
+.vs/
+.idea/
+*.user
+*.suo
